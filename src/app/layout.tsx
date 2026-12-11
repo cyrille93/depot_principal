@@ -5,6 +5,7 @@ import { AgeGate } from "@/components/AgeGate";
 import { Presence } from "@/components/Presence";
 import { BottomNav } from "@/components/BottomNav";
 import { PWARegister } from "@/components/PWARegister";
+import { InvitationInstallation } from "@/components/InvitationInstallation";
 import { VisiteTracker } from "@/components/VisiteTracker";
 
 export const metadata: Metadata = {
@@ -47,6 +48,7 @@ export default function RootLayout({
         <Presence />
         <ToastProvider>{children}</ToastProvider>
         <BottomNav />
+        <InvitationInstallation />
       </body>
     </html>
   );

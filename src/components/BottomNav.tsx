@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { Home, Heart, Plus, MessageSquare, User } from "lucide-react";
 
 // Onglets de navigation principaux (mobile). Masquée sur les pages de détail.
-const TABS_VISIBLES = ["/", "/favoris", "/messages", "/compte"];
+export const TABS_VISIBLES = ["/", "/favoris", "/messages", "/compte"];
 
 export function BottomNav() {
   const pathname = usePathname();
