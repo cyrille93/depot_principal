@@ -664,6 +664,13 @@ export function AdminClient({
                 <span className="text-xs text-action-verte">Visites, temps moyen →</span>
               </Link>
               <Link
+                href="/admin/installations"
+                className="mt-3 flex items-center justify-between rounded-carte border border-bordure bg-carte p-4 hover:border-feuille"
+              >
+                <span className="text-sm font-medium text-principal">Installations de l'application</span>
+                <span className="text-xs text-action-verte">Par jour, semaine, mois, année →</span>
+              </Link>
+              <Link
                 href="/admin/galerie"
                 className="mt-3 flex items-center justify-between rounded-carte border border-bordure bg-carte p-4 hover:border-feuille"
               >

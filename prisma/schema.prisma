@@ -591,3 +591,22 @@ model VideoGalerieCommentaire {
   @@index([videoId])
   @@index([createdAt])
 }
+
+enum PlateformeApp {
+  ANDROID
+  IOS
+  AUTRE
+}
+
+// Installations de l'application (PWA), comptées par appareil de façon anonyme :
+// un appareil est enregistré à la 1re ouverture de l'app depuis l'écran d'accueil.
+model InstallationApp {
+  id                String        @id @default(cuid())
+  appareilId        String        @unique
+  plateforme        PlateformeApp @default(AUTRE)
+  premiereOuverture DateTime      @default(now())
+  derniereOuverture DateTime      @default(now())
+  nbOuvertures      Int           @default(1)
+
+  @@index([premiereOuverture])
+}
